@@ -47,7 +47,7 @@ url = { version = "2.5", default-features = false, features = ["std"] }
 [build-dependencies]
 # Minify the stylesheet and the scripts, see `build.rs`.
 lightningcss = { version = "1.0.0-alpha.72", default-features = false }
-oxc = { version = "0.157", default-features = false, features = ["codegen", "minifier"] }
+oxc = { version = "0.158", default-features = false, features = ["codegen", "minifier"] }
 
 [dev-dependencies]
 http-body-util = { version = "0.1", default-features = false }
